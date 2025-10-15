@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Miming Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            padding: 40px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 700px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .header .icon {
+            font-size: 4em;
+            margin-bottom: 15px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+        
+        .content {
+            color: #2c3e50;
+            line-height: 1.8;
+        }
+        
+        .content > p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        
+        .participants {
+            background: #ffe0f0;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+            font-size: 1.1em;
+        }
+        
+        .participants div {
+            margin: 10px 0;
+            font-weight: 600;
+            color: #c2185b;
+        }
+        
+        .description {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 5px solid #f5576c;
+        }
+        
+        .description strong {
+            color: #f5576c;
+            font-size: 1.2em;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        .description p {
+            color: #495057;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <div class="icon">🎭</div>
+            <h1>MIMING GAME</h1>
+            <p>Mímica y Adivinanzas</p>
+        </div>
+        
+        <div class="content">
+            <p>¡Diversión garantizada con mímica y adivinanzas!</p>
+            
+            <div class="participants">
+                <div>👥 <strong>Participación:</strong> Grupos de 3 personas</div>
+                <div>🎯 <strong>Dinámica:</strong> 1 persona hace mímica, 2 adivinan</div>
+            </div>
+            
+            <div class="description">
+                <strong>Descripción:</strong>
+                <p>Un miembro del equipo representará oraciones en inglés mediante mímica, mientras sus compañeros intentan adivinarlas. ¡Coordinación y creatividad al máximo!</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
